@@ -1,0 +1,33 @@
+source_book,rule_type,key,value,notes
+Common / Both,calculation_rule,digit_reduction,Reduce multi-digit numbers by summing digits repeatedly until a single digit is obtained.,Example: 25 -> 2+5 = 7
+Common / Both,calculation_rule,base_numbers,"1,2,3,4,5,6,7,8,9",Numerology operates on the basic numbers 1 to 9.
+Science of Fortune,number_to_planet,1,Sun,Indian/South Indian style mapping
+Science of Fortune,number_to_planet,2,Moon,
+Science of Fortune,number_to_planet,3,Jupiter,
+Science of Fortune,number_to_planet,4,Rahu,Important: differs from Cheiro
+Science of Fortune,number_to_planet,5,Mercury,
+Science of Fortune,number_to_planet,6,Venus,
+Science of Fortune,number_to_planet,7,Ketu,Important: differs from Cheiro
+Science of Fortune,number_to_planet,8,Saturn,
+Science of Fortune,number_to_planet,9,Mars,
+Cheiro,number_to_planet,1,Sun,Western/Cheiro mapping
+Cheiro,number_to_planet,2,Moon,
+Cheiro,number_to_planet,3,Jupiter,
+Cheiro,number_to_planet,4,Uranus,Important: differs from Science of Fortune
+Cheiro,number_to_planet,5,Mercury,
+Cheiro,number_to_planet,6,Venus,
+Cheiro,number_to_planet,7,Neptune,Important: differs from Science of Fortune
+Cheiro,number_to_planet,8,Saturn,
+Cheiro,number_to_planet,9,Mars,
+Cheiro,day_to_number,Sunday,1,
+Cheiro,day_to_number,Monday,2,
+Cheiro,day_to_number,Tuesday,9,
+Cheiro,day_to_number,Wednesday,5,
+Cheiro,day_to_number,Thursday,3,
+Cheiro,day_to_number,Friday,6,
+Cheiro,day_to_number,Saturday,8,
+Common / Both,birth_rule,birth_number,Derived from the day of birth and reduced to a single digit.,Example: 28 -> 2+8=10 -> 1
+Common / Both,birth_rule,destiny_number,Derived from the full date of birth by summing all digits and reducing to a single digit.,Example: 30/08/2001 -> 3+0+0+8+2+0+0+1 = 14 -> 5
+Project note,caution,name_number_mapping,Do not finalize letter-to-number mapping unless verified against the specific system you choose to implement.,Cheiro/Chaldean and Pythagorean systems differ.
+Conflict note,source_conflict,4,Science of Fortune -> Rahu ; Cheiro -> Uranus,Keep separate in the app.
+Conflict note,source_conflict,7,Science of Fortune -> Ketu ; Cheiro -> Neptune,Keep separate in the app.

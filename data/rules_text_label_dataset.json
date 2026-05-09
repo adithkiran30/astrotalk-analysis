@@ -1,0 +1,130 @@
+[
+  {
+    "text": "Source book: Common / Both. Rule type: calculation_rule. Key: digit_reduction. Value: Reduce multi-digit numbers by summing digits repeatedly until a single digit is obtained.. Notes: Example: 25 -> 2+5 = 7.",
+    "label": "calculation_rule"
+  },
+  {
+    "text": "Source book: Common / Both. Rule type: calculation_rule. Key: base_numbers. Value: 1,2,3,4,5,6,7,8,9. Notes: Numerology operates on the basic numbers 1 to 9..",
+    "label": "calculation_rule"
+  },
+  {
+    "text": "Source book: Science of Fortune. Rule type: number_to_planet. Key: 1. Value: Sun. Notes: Indian/South Indian style mapping.",
+    "label": "number_to_planet"
+  },
+  {
+    "text": "Source book: Science of Fortune. Rule type: number_to_planet. Key: 2. Value: Moon. Notes: .",
+    "label": "number_to_planet"
+  },
+  {
+    "text": "Source book: Science of Fortune. Rule type: number_to_planet. Key: 3. Value: Jupiter. Notes: .",
+    "label": "number_to_planet"
+  },
+  {
+    "text": "Source book: Science of Fortune. Rule type: number_to_planet. Key: 4. Value: Rahu. Notes: Important: differs from Cheiro.",
+    "label": "number_to_planet"
+  },
+  {
+    "text": "Source book: Science of Fortune. Rule type: number_to_planet. Key: 5. Value: Mercury. Notes: .",
+    "label": "number_to_planet"
+  },
+  {
+    "text": "Source book: Science of Fortune. Rule type: number_to_planet. Key: 6. Value: Venus. Notes: .",
+    "label": "number_to_planet"
+  },
+  {
+    "text": "Source book: Science of Fortune. Rule type: number_to_planet. Key: 7. Value: Ketu. Notes: Important: differs from Cheiro.",
+    "label": "number_to_planet"
+  },
+  {
+    "text": "Source book: Science of Fortune. Rule type: number_to_planet. Key: 8. Value: Saturn. Notes: .",
+    "label": "number_to_planet"
+  },
+  {
+    "text": "Source book: Science of Fortune. Rule type: number_to_planet. Key: 9. Value: Mars. Notes: .",
+    "label": "number_to_planet"
+  },
+  {
+    "text": "Source book: Cheiro. Rule type: number_to_planet. Key: 1. Value: Sun. Notes: Western/Cheiro mapping.",
+    "label": "number_to_planet"
+  },
+  {
+    "text": "Source book: Cheiro. Rule type: number_to_planet. Key: 2. Value: Moon. Notes: .",
+    "label": "number_to_planet"
+  },
+  {
+    "text": "Source book: Cheiro. Rule type: number_to_planet. Key: 3. Value: Jupiter. Notes: .",
+    "label": "number_to_planet"
+  },
+  {
+    "text": "Source book: Cheiro. Rule type: number_to_planet. Key: 4. Value: Uranus. Notes: Important: differs from Science of Fortune.",
+    "label": "number_to_planet"
+  },
+  {
+    "text": "Source book: Cheiro. Rule type: number_to_planet. Key: 5. Value: Mercury. Notes: .",
+    "label": "number_to_planet"
+  },
+  {
+    "text": "Source book: Cheiro. Rule type: number_to_planet. Key: 6. Value: Venus. Notes: .",
+    "label": "number_to_planet"
+  },
+  {
+    "text": "Source book: Cheiro. Rule type: number_to_planet. Key: 7. Value: Neptune. Notes: Important: differs from Science of Fortune.",
+    "label": "number_to_planet"
+  },
+  {
+    "text": "Source book: Cheiro. Rule type: number_to_planet. Key: 8. Value: Saturn. Notes: .",
+    "label": "number_to_planet"
+  },
+  {
+    "text": "Source book: Cheiro. Rule type: number_to_planet. Key: 9. Value: Mars. Notes: .",
+    "label": "number_to_planet"
+  },
+  {
+    "text": "Source book: Cheiro. Rule type: day_to_number. Key: Sunday. Value: 1. Notes: .",
+    "label": "day_to_number"
+  },
+  {
+    "text": "Source book: Cheiro. Rule type: day_to_number. Key: Monday. Value: 2. Notes: .",
+    "label": "day_to_number"
+  },
+  {
+    "text": "Source book: Cheiro. Rule type: day_to_number. Key: Tuesday. Value: 9. Notes: .",
+    "label": "day_to_number"
+  },
+  {
+    "text": "Source book: Cheiro. Rule type: day_to_number. Key: Wednesday. Value: 5. Notes: .",
+    "label": "day_to_number"
+  },
+  {
+    "text": "Source book: Cheiro. Rule type: day_to_number. Key: Thursday. Value: 3. Notes: .",
+    "label": "day_to_number"
+  },
+  {
+    "text": "Source book: Cheiro. Rule type: day_to_number. Key: Friday. Value: 6. Notes: .",
+    "label": "day_to_number"
+  },
+  {
+    "text": "Source book: Cheiro. Rule type: day_to_number. Key: Saturday. Value: 8. Notes: .",
+    "label": "day_to_number"
+  },
+  {
+    "text": "Source book: Common / Both. Rule type: birth_rule. Key: birth_number. Value: Derived from the day of birth and reduced to a single digit.. Notes: Example: 28 -> 2+8=10 -> 1.",
+    "label": "birth_rule"
+  },
+  {
+    "text": "Source book: Common / Both. Rule type: birth_rule. Key: destiny_number. Value: Derived from the full date of birth by summing all digits and reducing to a single digit.. Notes: Example: 30/08/2001 -> 3+0+0+8+2+0+0+1 = 14 -> 5.",
+    "label": "birth_rule"
+  },
+  {
+    "text": "Source book: Project note. Rule type: caution. Key: name_number_mapping. Value: Do not finalize letter-to-number mapping unless verified against the specific system you choose to implement.. Notes: Cheiro/Chaldean and Pythagorean systems differ..",
+    "label": "caution"
+  },
+  {
+    "text": "Source book: Conflict note. Rule type: source_conflict. Key: 4. Value: Science of Fortune -> Rahu ; Cheiro -> Uranus. Notes: Keep separate in the app..",
+    "label": "source_conflict"
+  },
+  {
+    "text": "Source book: Conflict note. Rule type: source_conflict. Key: 7. Value: Science of Fortune -> Ketu ; Cheiro -> Neptune. Notes: Keep separate in the app..",
+    "label": "source_conflict"
+  }
+]
